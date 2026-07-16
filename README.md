@@ -1,6 +1,6 @@
-# biompus
+# BIOMPUS
 
-A new Flutter project.
+Biodata Mahasiswa Kampus
 
 ## Getting Started
 
